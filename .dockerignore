@@ -1,0 +1,10 @@
+node_modules
+.output
+.vercel
+dist
+screenshots
+artifacts
+.git
+*.log
+.grok/preview.log
+.grok/preview.pid
