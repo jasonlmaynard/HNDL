@@ -1,9 +1,12 @@
-# HNDL
+# HNDL (Harvest Now, Decrypt Later) Observer Tool OpenSource
+<img width="1920" height="1080" alt="HNDL-Arch" src="https://github.com/user-attachments/assets/5dd9a44e-ebe3-4c03-a1a8-c33ff4a4e61f" />
 
-Video walkthrough 
-HNDL (Harvest Now, Decrypt Later) Observer Tool OpenSource
+**Video walkthrough** 
 https://youtu.be/gj-fYuElsME
+
 In this video we will use the HNDL observer tool to assess our environment to determine what TLS ciphers are in use and identify what is required to move towards PQC readiness with hybrid key exchange using TLS 1.3 and X25519MLKEM768.
+
+<img width="1792" height="1008" alt="hndl-slide" src="https://github.com/user-attachments/assets/44aaea0f-fe1e-4b89-9dd8-2c7d02886a94" />
 
 **Harvest Now, Decrypt Later.** Risk coming.
 
